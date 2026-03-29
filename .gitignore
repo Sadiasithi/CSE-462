@@ -1,0 +1,59 @@
+# ---------------------------
+# Virtual environment folders
+# ---------------------------
+myenv/
+venv/
+env/
+
+# ---------------------------
+# Python cache / compiled files
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---------------------------
+# Environment variables
+# ---------------------------
+.env
+
+# ---------------------------
+# Jupyter Notebook checkpoints
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# VS Code settings
+# ---------------------------
+.vscode/
+
+# ---------------------------
+# OS / system files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+
+# ---------------------------
+# Build / distribution
+# ---------------------------
+build/
+dist/
+*.egg-info/
+
+# ---------------------------
+# Coverage reports
+# ---------------------------
+.coverage
+htmlcov/
+
+# ---------------------------
+# Temporary files / swap
+# ---------------------------
+*.tmp
+*.swpsoc-LiveJournal1.txt
